@@ -12,9 +12,9 @@ In this project, I have used live traffic maps from mapbox. When user selects a 
 
 ## App Screenshots:
 <center><img src = "https://github.com/Ayyanchira/MapBoxExplore/blob/master/IMG_1467.PNG" alt="Screenshot 1" width="300" height="600"></center>
-![ScreenShot 1](https://github.com/Ayyanchira/MapBoxExplore/blob/master/IMG_1467.PNG =250x250)
 
-![ScreenShot 2](https://github.com/Ayyanchira/MapBoxExplore/blob/master/IMG_1468.PNG | width = 100)
+<center><img src = "https://github.com/Ayyanchira/MapBoxExplore/blob/master/IMG_1468.PNG" alt="Screenshot 1" width="300" height="600"></center>
 
-![ScreenShot 3](https://github.com/Ayyanchira/MapBoxExplore/blob/master/IMG_1469.PNG | width = 100)
+<center><img src = "https://github.com/Ayyanchira/MapBoxExplore/blob/master/IMG_1469.PNG" alt="Screenshot 1" width="300" height="600"></center>
+
 
