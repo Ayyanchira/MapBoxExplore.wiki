@@ -1,4 +1,4 @@
-![](https://github.com/Ayyanchira/MapBoxExplore/blob/master/IMG_1467.PNG | width = 100)
+
 
 
 ### Welcome to the MapBoxExplore!
@@ -12,4 +12,8 @@ In this project, I have used live traffic maps from mapbox. When user selects a 
 
 ## App Screenshots:
 ![ScreenShot 1](https://github.com/Ayyanchira/MapBoxExplore/blob/master/IMG_1467.PNG){:class="img-responsive"}
+
+![ScreenShot 2](https://github.com/Ayyanchira/MapBoxExplore/blob/master/IMG_1468.PNG | width = 100)
+
+![ScreenShot 3](https://github.com/Ayyanchira/MapBoxExplore/blob/master/IMG_1469.PNG | width = 100)
 
