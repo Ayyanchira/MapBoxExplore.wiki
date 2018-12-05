@@ -1,4 +1,7 @@
-Welcome to the MapBoxExplore wiki!
+![](https://github.com/Ayyanchira/MapBoxExplore/blob/master/IMG_1467.PNG | width = 100)
+
+
+##Welcome to the MapBoxExplore wiki!
 
 
 This is a Unity project built for iOS.
