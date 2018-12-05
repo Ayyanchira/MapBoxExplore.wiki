@@ -25,3 +25,5 @@ In this project, I have used live traffic maps from mapbox. When user selects a 
   <source src="https://www.youtube.com/watch?v=I5wQIU2wk98&feature=youtu.be">
 Your browser does not support the video tag.
 </video>
+
+[![App Demo Video](https://github.com/Ayyanchira/MapBoxExplore/blob/master/IMG_1469.PNG)](https://www.youtube.com/watch?v=I5wQIU2wk98&feature=youtu.be)
