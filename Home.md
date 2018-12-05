@@ -19,3 +19,9 @@ In this project, I have used live traffic maps from mapbox. When user selects a 
 <img src = "https://github.com/Ayyanchira/MapBoxExplore/blob/master/IMG_1469.PNG" alt="Screenshot 1" width="300" height="600">
 
 </p>
+
+## App Demo:
+<video width="320" height="240" controls>
+  <source src="https://www.youtube.com/watch?v=I5wQIU2wk98&feature=youtu.be">
+Your browser does not support the video tag.
+</video>
